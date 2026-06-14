@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Пошук судових рішень</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Пошук судових рішень</h1>
+    </header>
+    <main>
+      <section id="controls">
+        <label>
+          API&nbsp;ключ:<br />
+          <input type="text" id="apiKey" placeholder="Введіть свій API ключ" />
+        </label>
+        <label>
+          Пошуковий запит:<br />
+          <input type="text" id="searchText" placeholder="Напр. стягнення 5000 грн" />
+        </label>
+        <label>
+          Номер справи:<br />
+          <input type="text" id="causeNum" placeholder="Напр. 910/2816/24" />
+        </label>
+        <label>
+          Початок періоду:<br />
+          <input type="date" id="dateBegin" />
+        </label>
+        <label>
+          Кінець періоду:<br />
+          <input type="date" id="dateEnd" />
+        </label>
+        <button id="searchBtn">Шукати</button>
+      </section>
+      <section id="results">
+        <h2>Результати</h2>
+        <ul id="casesList"></ul>
+      </section>
+      <section id="documents" hidden>
+        <h2>Документи у справі</h2>
+        <ul id="docsList"></ul>
+      </section>
+      <section id="docText" hidden>
+        <h2>Текст документа</h2>
+        <pre id="docContent"></pre>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

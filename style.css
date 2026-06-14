@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+header {
+  background-color: #0057b7;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  padding: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+#controls label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+#controls input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+#searchBtn {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #0057b7;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#searchBtn:hover {
+  background-color: #004296;
+}
+
+#results ul,
+#documents ul {
+  list-style: none;
+  padding: 0;
+}
+
+.case-item,
+.doc-item {
+  background: white;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.case-item:hover,
+.doc-item:hover {
+  background-color: #eef3ff;
+}
+
+#docContent {
+  white-space: pre-wrap;
+  background: white;
+  padding: 1rem;
+  border: 1px solid #ddd;
+}
